@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Challenge Léon Lagrange - Tournoi Seniors du FC Bagnols-Pont">
+    <title>Challenge Léon Lagrange | FC Bagnols-Pont</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="tournoi-page">
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="../index.html" class="nav__logo">
+                <img src="../images/logo-fcbp.png" alt="Logo FCBP" class="logo-image">
+                <span class="logo-text">FC Bagnols-Pont</span>
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="../index.html#accueil" class="nav__link">Accueil</a></li>
+                    <li class="nav__item"><a href="../index.html#histoire" class="nav__link">Histoire</a></li>
+                    <li class="nav__item"><a href="../index.html#palmares" class="nav__link">Palmarès</a></li>
+                    <li class="nav__item"><a href="../index.html#tournois" class="nav__link active">Tournois</a></li>
+                    <li class="nav__item"><a href="../index.html#galerie" class="nav__link">Galerie</a></li>
+                    <li class="nav__item"><a href="../index.html#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__close" id="nav-close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav__toggle" id="nav-toggle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Tournoi Header -->
+        <section class="tournoi-header">
+            <div class="container">
+                <a href="../index.html#tournois" class="tournoi-header__back">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 12H5M12 19l-7-7 7-7" />
+                    </svg>
+                    Retour aux tournois
+                </a>
+                <span class="tournoi-header__category">Seniors</span>
+                <h1 class="tournoi-header__title">Challenge Léon Lagrange</h1>
+                <div class="tournoi-header__info">
+                    <div class="tournoi-header__info-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        12-13 Juillet 2025
+                    </div>
+                    <div class="tournoi-header__info-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        Stade Léo Lagrange
+                    </div>
+                    <div class="tournoi-header__info-item">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                            <circle cx="9" cy="7" r="4" />
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                        </svg>
+                        8 équipes
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bracket Section -->
+        <section class="bracket-section">
+            <div class="container">
+                <div class="match-list">
+                    <!-- Quarts de finale -->
+                    <div class="match-list__round">
+                        <h3 class="match-list__round-title">🏆 Quarts de finale — Samedi 12 Juillet</h3>
+                        <div class="match-list__matches">
+                            <!-- Match 1 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name match-item__team-name--winner">FC Uzès Pont du
+                                        Gard</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home match-item__score-home--winner">3</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away">1</span>
+                                    </div>
+                                    <span class="match-item__time">10h00</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name">AS Villeneuve</span>
+                                </div>
+                            </div>
+                            <!-- Match 2 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name">Olympique Alès</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home">0</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away match-item__score-away--winner">2</span>
+                                    </div>
+                                    <span class="match-item__time">11h30</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name match-item__team-name--winner">Nîmes Olympique
+                                        B</span>
+                                </div>
+                            </div>
+                            <!-- Match 3 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name match-item__team-name--winner">US
+                                        Cavaillon</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home match-item__score-home--winner">2</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away">1</span>
+                                    </div>
+                                    <span class="match-item__time">14h00</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name">FC Martigues</span>
+                                </div>
+                            </div>
+                            <!-- Match 4 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name">Avignon Football 84</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home">1</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away match-item__score-away--winner">3</span>
+                                    </div>
+                                    <span class="match-item__time">15h30</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name match-item__team-name--winner">SC
+                                        Beaucaire</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demi-finales -->
+                    <div class="match-list__round">
+                        <h3 class="match-list__round-title">⚽ Demi-finales — Dimanche 13 Juillet</h3>
+                        <div class="match-list__matches">
+                            <!-- Demi 1 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name match-item__team-name--winner">FC Uzès Pont du
+                                        Gard</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home match-item__score-home--winner">2</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away">1</span>
+                                    </div>
+                                    <span class="match-item__time">10h00</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name">Nîmes Olympique B</span>
+                                </div>
+                            </div>
+                            <!-- Demi 2 -->
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name">US Cavaillon</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home">0</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away match-item__score-away--winner">1</span>
+                                    </div>
+                                    <span class="match-item__time">11h30</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name match-item__team-name--winner">SC
+                                        Beaucaire</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Petite Finale -->
+                    <div class="match-list__round">
+                        <h3 class="match-list__round-title">🥉 Match pour la 3ème place</h3>
+                        <div class="match-list__matches">
+                            <div class="match-item">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name match-item__team-name--winner">Nîmes Olympique
+                                        B</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home match-item__score-home--winner">2</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away">0</span>
+                                    </div>
+                                    <span class="match-item__time">14h00</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name">US Cavaillon</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Finale -->
+                    <div class="match-list__round">
+                        <h3 class="match-list__round-title">🏆 Finale — Dimanche 13 Juillet</h3>
+                        <div class="match-list__matches">
+                            <div class="match-item"
+                                style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 215, 0, 0.05)); border: 2px solid var(--accent-400);">
+                                <div class="match-item__team match-item__team--home">
+                                    <span class="match-item__team-name match-item__team-name--winner">FC Uzès Pont du
+                                        Gard</span>
+                                </div>
+                                <div class="match-item__center">
+                                    <div class="match-item__score">
+                                        <span class="match-item__score-home match-item__score-home--winner">3</span>
+                                        <span>-</span>
+                                        <span class="match-item__score-away">2</span>
+                                    </div>
+                                    <span class="match-item__time">16h00</span>
+                                    <span class="match-item__status match-item__status--finished">Terminé</span>
+                                </div>
+                                <div class="match-item__team match-item__team--away">
+                                    <span class="match-item__team-name">SC Beaucaire</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vainqueur -->
+                    <div style="text-align: center; padding: var(--space-8) 0;">
+                        <div class="winner-badge">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                                <path d="M4 22h16" />
+                                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+                            </svg>
+                            Vainqueur : FC Uzès Pont du Gard
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__bottom" style="padding-top: var(--space-6);">
+                <p>&copy; 2025 Football Club Bagnols-Pont. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
