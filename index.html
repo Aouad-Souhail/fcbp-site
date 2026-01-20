@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site officiel du Football Club Bagnols-Pont - Club de football du Gard depuis 2000">
+    <meta name="keywords" content="FC Bagnols-Pont, football, Gard, Bagnols-sur-Cèze, club sportif">
+    <title>FC Bagnols-Pont | Football Club du Gard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <div class="logo-icon">
+                    <span class="logo-letters">FCBP</span>
+                </div>
+                <span class="logo-text">FC Bagnols-Pont</span>
+            </a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#accueil" class="nav__link active">Accueil</a></li>
+                    <li class="nav__item"><a href="#histoire" class="nav__link">Histoire</a></li>
+                    <li class="nav__item"><a href="#palmares" class="nav__link">Palmarès</a></li>
+                    <li class="nav__item"><a href="#tournois" class="nav__link">Tournois</a></li>
+                    <li class="nav__item"><a href="#galerie" class="nav__link">Galerie</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+                <button class="nav__close" id="nav-close">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <button class="nav__toggle" id="nav-toggle">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="accueil">
+            <div class="hero__overlay"></div>
+            <div class="hero__particles" id="particles"></div>
+            <div class="hero__content container">
+                <div class="hero__badge">Depuis 2000</div>
+                <h1 class="hero__title">
+                    <span class="hero__title-line">Football Club</span>
+                    <span class="hero__title-main">Bagnols-Pont</span>
+                </h1>
+                <p class="hero__slogan">« L'union fait la force, le football forge les liens »</p>
+                <p class="hero__subtitle">Club emblématique du Gard, né de la passion et de l'union de deux histoires</p>
+                <div class="hero__buttons">
+                    <a href="#histoire" class="btn btn--primary">
+                        <span>Découvrir notre histoire</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#palmares" class="btn btn--secondary">
+                        <span>Nos résultats</span>
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="25">0</span>
+                        <span class="hero__stat-label">Années d'existence</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="2000">0</span>
+                        <span class="hero__stat-label">Places au stade</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="2">0</span>
+                        <span class="hero__stat-label">Clubs fondateurs</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__scroll">
+                <a href="#histoire" class="scroll-indicator">
+                    <span>Défiler</span>
+                    <div class="scroll-arrow"></div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Histoire Section -->
+        <section class="section histoire" id="histoire">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Notre héritage</span>
+                    <h2 class="section__title">L'Histoire du Club</h2>
+                    <p class="section__subtitle">Plus d'un siècle de passion footballistique</p>
+                </div>
+                
+                <div class="histoire__content">
+                    <div class="histoire__main">
+                        <div class="histoire__card histoire__card--featured">
+                            <div class="histoire__card-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                                    <path d="M2 12h20"/>
+                                </svg>
+                            </div>
+                            <h3>La Naissance d'un Géant Local</h3>
+                            <p>Le <strong>Football Club Bagnols-Pont</strong> voit le jour le <strong>21 juillet 2000</strong>, fruit d'une fusion historique entre deux institutions du football gardois : l'<strong>Union Club Bagnols Jeunesse (UCBJ)</strong>, fondé en 1992, et l'<strong>Indépendante de Pont-Saint-Esprit</strong>, dont la section football remonte à 1922.</p>
+                            <p>Cette union symbolise la volonté de rassembler les forces vives du football local pour créer un club capable de rivaliser à l'échelle régionale et au-delà.</p>
+                        </div>
+                        
+                        <div class="histoire__grid">
+                            <div class="histoire__card">
+                                <h4>🏟️ Notre Stade</h4>
+                                <p>Le club évolue au <strong>Stade Léon Lagrange</strong> de Bagnols-sur-Cèze, une enceinte moderne de <strong>2 000 places</strong> qui vibre au rythme des rencontres.</p>
+                            </div>
+                            <div class="histoire__card">
+                                <h4>🎨 Nos Couleurs</h4>
+                                <p>Le <strong>bleu</strong> et le <strong>blanc</strong> sont les couleurs emblématiques du FC Bagnols-Pont, symboles de pureté et de détermination.</p>
+                            </div>
+                            <div class="histoire__card">
+                                <h4>📍 Notre Territoire</h4>
+                                <p>Basé à <strong>Bagnols-sur-Cèze</strong> dans le département du <strong>Gard (30)</strong>, au cœur de la région Occitanie.</p>
+                            </div>
+                            <div class="histoire__card">
+                                <h4>⚽ Niveau Actuel</h4>
+                                <p>Le club évolue actuellement en <strong>Régional 3</strong> et continue de former les talents de demain dans ses différentes catégories.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="histoire__timeline">
+                        <h3 class="timeline__title">Dates Clés</h3>
+                        <div class="timeline">
+                            <div class="timeline__item">
+                                <div class="timeline__date">1910</div>
+                                <div class="timeline__content">
+                                    <h4>Création de l'Indépendante</h4>
+                                    <p>Fondation du club de Pont-Saint-Esprit</p>
+                                </div>
+                            </div>
+                            <div class="timeline__item">
+                                <div class="timeline__date">1922</div>
+                                <div class="timeline__content">
+                                    <h4>Section Football</h4>
+                                    <p>L'Indépendante lance sa section football</p>
+                                </div>
+                            </div>
+                            <div class="timeline__item">
+                                <div class="timeline__date">1992</div>
+                                <div class="timeline__content">
+                                    <h4>Naissance de l'UCBJ</h4>
+                                    <p>Création de l'Union Club Bagnols Jeunesse</p>
+                                </div>
+                            </div>
+                            <div class="timeline__item timeline__item--highlight">
+                                <div class="timeline__date">2000</div>
+                                <div class="timeline__content">
+                                    <h4>La Fusion Historique</h4>
+                                    <p>Naissance du FC Bagnols-Pont le 21 juillet</p>
+                                </div>
+                            </div>
+                            <div class="timeline__item">
+                                <div class="timeline__date">2023</div>
+                                <div class="timeline__content">
+                                    <h4>National 3</h4>
+                                    <p>Passage en National 3</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Palmarès Section -->
+        <section class="section palmares" id="palmares">
+            <div class="container">
+                <div class="section__header section__header--light">
+                    <span class="section__tag">Nos exploits</span>
+                    <h2 class="section__title">Palmarès & Résultats</h2>
+                    <p class="section__subtitle">Le parcours sportif du FC Bagnols-Pont</p>
+                </div>
+
+                <div class="palmares__content">
+                    <div class="palmares__highlights">
+                        <div class="highlight-card">
+                            <div class="highlight-card__icon">🏆</div>
+                            <div class="highlight-card__content">
+                                <h3>Coupe Gambardella</h3>
+                                <p>Parcours mémorable des U18 au début des années 2000, affrontant l'AS Saint-Étienne</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-card__icon">⚽</div>
+                            <div class="highlight-card__content">
+                                <h3>Coupe de France</h3>
+                                <p>Participations régulières à la compétition reine du football français</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-card__icon">📈</div>
+                            <div class="highlight-card__content">
+                                <h3>National 3</h3>
+                                <p>Niveau le plus élevé atteint par le club lors de la saison 2022-2023</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="palmares__table-container">
+                        <h3 class="palmares__subtitle">Saisons Récentes</h3>
+                        <div class="table-wrapper">
+                            <table class="palmares__table">
+                                <thead>
+                                    <tr>
+                                        <th>Saison</th>
+                                        <th>Championnat</th>
+                                        <th>Position</th>
+                                        <th>Coupe de France</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>2024-2025</td>
+                                        <td>Régional 3</td>
+                                        <td><span class="badge badge--current">5ème (en cours)</span></td>
+                                        <td>-</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2023-2024</td>
+                                        <td>Régional 1</td>
+                                        <td>Barrages maintien</td>
+                                        <td>1er tour fédéral</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2022-2023</td>
+                                        <td>National 3</td>
+                                        <td>Relégation</td>
+                                        <td>2ème tour fédéral</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2021-2022</td>
+                                        <td>National 3</td>
+                                        <td>Maintien</td>
+                                        <td>3ème tour</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="palmares__current">
+                        <h3 class="palmares__subtitle">Classement Actuel</h3>
+                        <div class="current-standing">
+                            <div class="standing-card">
+                                <div class="standing-card__position">5<sup>ème</sup></div>
+                                <div class="standing-card__details">
+                                    <span class="standing-card__league">Régional 3 - Poule A</span>
+                                    <span class="standing-card__points">12 points</span>
+                                </div>
+                                <div class="standing-card__season">Saison 2024-2025</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tournois Section -->
+        <section class="section tournois" id="tournois">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Événements</span>
+                    <h2 class="section__title">Nos Tournois</h2>
+                    <p class="section__subtitle">Les rendez-vous sportifs du FC Bagnols-Pont</p>
+                </div>
+
+                <div class="tournois__grid">
+                    <article class="tournoi-card">
+                        <div class="tournoi-card__header">
+                            <span class="tournoi-card__date">Juin 2025</span>
+                            <span class="tournoi-card__category">U13</span>
+                        </div>
+                        <h3 class="tournoi-card__title">Tournoi des Jeunes Pousses</h3>
+                        <p class="tournoi-card__description">Tournoi annuel dédié aux catégories U11 et U13. Une journée de football, de convivialité et de découverte pour les plus jeunes.</p>
+                        <div class="tournoi-card__details">
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>16 équipes</span>
+                            </div>
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                                <span>14-15 Juin</span>
+                            </div>
+                        </div>
+                        <div class="tournoi-card__status tournoi-card__status--upcoming">Inscriptions ouvertes</div>
+                    </article>
+
+                    <article class="tournoi-card">
+                        <div class="tournoi-card__header">
+                            <span class="tournoi-card__date">Juillet 2025</span>
+                            <span class="tournoi-card__category">Seniors</span>
+                        </div>
+                        <h3 class="tournoi-card__title">Challenge Léon Lagrange</h3>
+                        <p class="tournoi-card__description">Tournoi de prestige réunissant les meilleures équipes seniors de la région. Compétition intense et ambiance festive garanties.</p>
+                        <div class="tournoi-card__details">
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>8 équipes</span>
+                            </div>
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                                <span>12-13 Juillet</span>
+                            </div>
+                        </div>
+                        <div class="tournoi-card__status tournoi-card__status--upcoming">Bientôt</div>
+                    </article>
+
+                    <article class="tournoi-card">
+                        <div class="tournoi-card__header">
+                            <span class="tournoi-card__date">Août 2025</span>
+                            <span class="tournoi-card__category">U17</span>
+                        </div>
+                        <h3 class="tournoi-card__title">Trophée de la Rentrée</h3>
+                        <p class="tournoi-card__description">Tournoi de reprise pour les U15 et U17. L'occasion idéale de reprendre la compétition avant le début de la saison officielle.</p>
+                        <div class="tournoi-card__details">
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>12 équipes</span>
+                            </div>
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                                <span>23-24 Août</span>
+                            </div>
+                        </div>
+                        <div class="tournoi-card__status tournoi-card__status--upcoming">À venir</div>
+                    </article>
+
+                    <article class="tournoi-card tournoi-card--past">
+                        <div class="tournoi-card__header">
+                            <span class="tournoi-card__date">Décembre 2024</span>
+                            <span class="tournoi-card__category">U9</span>
+                        </div>
+                        <h3 class="tournoi-card__title">Tournoi Indoor de Noël</h3>
+                        <p class="tournoi-card__description">Tournoi en salle pour les plus petits. Ambiance festive avec remise de cadeaux à tous les participants.</p>
+                        <div class="tournoi-card__details">
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>20 équipes</span>
+                            </div>
+                            <div class="tournoi-card__detail">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12"/>
+                                </svg>
+                                <span>Terminé</span>
+                            </div>
+                        </div>
+                        <div class="tournoi-card__status tournoi-card__status--completed">Terminé</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galerie Section -->
+        <section class="section galerie" id="galerie">
+            <div class="container">
+                <div class="section__header section__header--light">
+                    <span class="section__tag">Médias</span>
+                    <h2 class="section__title">Galerie Photos</h2>
+                    <p class="section__subtitle">Les moments forts du FC Bagnols-Pont</p>
+                </div>
+
+                <div class="galerie__grid">
+                    <div class="galerie__item galerie__item--large">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--primary-600), var(--primary-800));">
+                            <div class="galerie__placeholder">
+                                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                                    <path d="M21 15l-5-5L5 21"/>
+                                </svg>
+                                <span>Stade Léon Lagrange</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">Vue aérienne du Stade Léon Lagrange</div>
+                    </div>
+                    <div class="galerie__item">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--primary-500), var(--primary-700));">
+                            <div class="galerie__placeholder">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>Équipe Senior</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">L'équipe première</div>
+                    </div>
+                    <div class="galerie__item">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--accent-500), var(--accent-700));">
+                            <div class="galerie__placeholder">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                                </svg>
+                                <span>Logo FCBP</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">Emblème du club</div>
+                    </div>
+                    <div class="galerie__item">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--primary-400), var(--primary-600));">
+                            <div class="galerie__placeholder">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                                    <path d="M2 12h20"/>
+                                </svg>
+                                <span>Action de jeu</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">Match au stade</div>
+                    </div>
+                    <div class="galerie__item">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--primary-700), var(--primary-900));">
+                            <div class="galerie__placeholder">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M6 9l6 6 6-6"/>
+                                </svg>
+                                <span>École de Foot</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">Nos jeunes talents</div>
+                    </div>
+                    <div class="galerie__item galerie__item--wide">
+                        <div class="galerie__image" style="background: linear-gradient(135deg, var(--primary-600), var(--accent-600));">
+                            <div class="galerie__placeholder">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                                <span>Supporters</span>
+                            </div>
+                        </div>
+                        <div class="galerie__caption">Les fidèles supporters</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__tag">Rejoignez-nous</span>
+                    <h2 class="section__title">Contact & Informations</h2>
+                    <p class="section__subtitle">Venez nous rencontrer au stade</p>
+                </div>
+
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3>Adresse</h3>
+                                <p>Stade Léon Lagrange<br>30200 Bagnols-sur-Cèze<br>Gard, Occitanie</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                    <line x1="16" y1="2" x2="16" y2="6"/>
+                                    <line x1="8" y1="2" x2="8" y2="6"/>
+                                    <line x1="3" y1="10" x2="21" y2="10"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3>Entraînements</h3>
+                                <p>Mardi & Jeudi : 18h30 - 20h30<br>Samedi : 10h00 - 12h00<br>(Horaires selon catégories)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__card">
+                            <div class="contact__card-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    <polyline points="22,6 12,13 2,6"/>
+                                </svg>
+                            </div>
+                            <div class="contact__card-content">
+                                <h3>Contact</h3>
+                                <p>contact@fcbagnolspont.fr<br>Secrétariat : Mercredi & Vendredi<br>14h00 - 18h00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact__map">
+                        <div class="map-placeholder">
+                            <div class="map-placeholder__content">
+                                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                                <h3>Stade Léon Lagrange</h3>
+                                <p>Bagnols-sur-Cèze (30)</p>
+                                <a href="https://maps.google.com/?q=Stade+Leon+Lagrange+Bagnols+sur+Ceze" target="_blank" rel="noopener" class="btn btn--primary btn--small">
+                                    Voir sur Google Maps
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <div class="logo-icon logo-icon--small">
+                            <span class="logo-letters">FCBP</span>
+                        </div>
+                        <span>FC Bagnols-Pont</span>
+                    </div>
+                    <p class="footer__tagline">L'union fait la force, le football forge les liens</p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4>Navigation</h4>
+                        <ul>
+                            <li><a href="#accueil">Accueil</a></li>
+                            <li><a href="#histoire">Histoire</a></li>
+                            <li><a href="#palmares">Palmarès</a></li>
+                            <li><a href="#tournois">Tournois</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Le Club</h4>
+                        <ul>
+                            <li><a href="#galerie">Galerie</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Inscription</a></li>
+                            <li><a href="#">Partenaires</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4>Suivez-nous</h4>
+                        <div class="footer__social">
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Instagram">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Twitter">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 Football Club Bagnols-Pont. Tous droits réservés.</p>
+                <p class="footer__info">Club fondé en 2000 • Bagnols-sur-Cèze, Gard (30)</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
