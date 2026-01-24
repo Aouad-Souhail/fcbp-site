@@ -1162,6 +1162,34 @@ h6 {
     color: var(--gray-600);
 }
 
+/* Affiche Tournoi - Style simple pour l'affiche unique */
+.tournoi-affiche {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tournoi-affiche__image {
+    max-width: 100%;
+    max-height: 700px;
+    width: auto;
+    height: auto;
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-xl);
+    transition: transform var(--transition-base);
+}
+
+.tournoi-affiche__image:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+    .tournoi-affiche__image {
+        max-height: 500px;
+        border-radius: var(--radius-xl);
+    }
+}
+
 /* =====================================================
    Galerie Section
    ===================================================== */
