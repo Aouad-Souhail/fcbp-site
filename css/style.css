@@ -515,37 +515,53 @@ h6 {
     font-size: 0.85rem;
 }
 
-/* Hero Stats */
+/* Hero Stats - Mobile-first approach */
 .hero__stats {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
-    gap: var(--space-8);
+    gap: var(--space-2);
 }
 
 .hero__stat {
     text-align: center;
-    padding: var(--space-4) var(--space-6);
+    padding: var(--space-2) var(--space-3);
     background: rgba(255, 255, 255, 0.05);
     border-radius: var(--radius-xl);
     backdrop-filter: blur(10px);
     border: 1px solid rgba(255, 255, 255, 0.1);
-    min-width: 140px;
+    min-width: auto;
+    flex: 1;
+    max-width: 140px;
 }
 
 .hero__stat-number {
     display: block;
     font-family: var(--font-display);
-    font-size: 2.5rem;
+    font-size: clamp(1.2rem, 4vw, 2.5rem);
     color: white;
     letter-spacing: 0.02em;
 }
 
 .hero__stat-label {
-    font-size: 0.8rem;
+    font-size: clamp(0.5rem, 1.5vw, 0.8rem);
     color: rgba(255, 255, 255, 0.6);
     text-transform: uppercase;
     letter-spacing: 0.1em;
+}
+
+/* Larger hero stats on tablets and up */
+@media (min-width: 768px) {
+    .hero__stats {
+        gap: var(--space-8);
+    }
+
+    .hero__stat {
+        padding: var(--space-4) var(--space-6);
+        min-width: 140px;
+        flex: none;
+        max-width: none;
+    }
 }
 
 /* Scroll Indicator */
@@ -1151,12 +1167,19 @@ h6 {
    ===================================================== */
 .galerie {
     background: linear-gradient(180deg, var(--primary-900), var(--gray-950));
+    overflow: hidden;
 }
 
 .galerie__grid {
     display: grid;
     gap: var(--space-4);
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+    .galerie__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 @media (min-width: 768px) {
@@ -1181,6 +1204,8 @@ h6 {
     overflow: hidden;
     cursor: pointer;
     transition: transform var(--transition-base);
+    aspect-ratio: 16 / 9;
+    min-height: 200px;
 }
 
 .galerie__item:hover {
@@ -1241,6 +1266,121 @@ h6 {
 .galerie__item:hover .galerie__caption {
     opacity: 1;
     transform: translateY(0);
+}
+
+/* =====================================================
+   Boutique Section
+   ===================================================== */
+.boutique {
+    background: linear-gradient(180deg, var(--gray-50), white);
+}
+
+.boutique__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-bottom: var(--space-12);
+}
+
+@media (min-width: 768px) {
+    .boutique__grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .boutique__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.boutique__product {
+    display: block;
+    background: white;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--gray-100);
+    transition: all var(--transition-base);
+    text-decoration: none;
+}
+
+.boutique__product:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-200);
+}
+
+.boutique__product-image {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: var(--gray-50);
+}
+
+.boutique__product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition-base);
+}
+
+.boutique__product:hover .boutique__product-image img {
+    transform: scale(1.05);
+}
+
+.boutique__product-info {
+    padding: var(--space-4);
+    text-align: center;
+}
+
+.boutique__product-info h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--gray-800);
+    margin-bottom: var(--space-2);
+}
+
+.boutique__product-cat {
+    display: inline-block;
+    padding: var(--space-1) var(--space-3);
+    background: var(--primary-100);
+    color: var(--primary-700);
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: var(--radius-full);
+}
+
+.boutique__cta {
+    display: flex;
+    justify-content: center;
+}
+
+.boutique__cta .btn {
+    background: linear-gradient(135deg, var(--primary-600), var(--primary-700));
+    color: white;
+    box-shadow: 0 4px 20px rgba(74, 111, 165, 0.3);
+}
+
+.boutique__cta .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(74, 111, 165, 0.4);
+}
+
+/* Mobile adjustments for boutique */
+@media (max-width: 480px) {
+    .boutique__grid {
+        gap: var(--space-4);
+    }
+
+    .boutique__product-info {
+        padding: var(--space-3);
+    }
+
+    .boutique__product-info h4 {
+        font-size: 0.85rem;
+    }
 }
 
 /* =====================================================
@@ -1472,16 +1612,6 @@ h6 {
    Responsive Adjustments
    ===================================================== */
 @media (max-width: 640px) {
-    .hero__stats {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .hero__stat {
-        width: 100%;
-        max-width: 280px;
-    }
-
     .section {
         padding: var(--space-16) 0;
     }
@@ -1912,5 +2042,302 @@ h6 {
         order: -1;
         padding-bottom: var(--space-2);
         border-bottom: 1px solid var(--gray-200);
+    }
+}
+
+/* =====================================================
+   Mobile Responsive Fixes (max-width: 480px)
+   ===================================================== */
+@media (max-width: 480px) {
+
+    /* Reduce container padding on mobile */
+    .container {
+        padding: 0 var(--space-4);
+    }
+
+    /* Section padding reduction */
+    .section {
+        padding: var(--space-12) 0;
+    }
+
+    .section__header {
+        margin-bottom: var(--space-8);
+    }
+
+    /* Hero adjustments */
+    .hero__content {
+        padding: calc(var(--header-height) + var(--space-6)) var(--space-4) var(--space-8);
+    }
+
+    .hero__badge {
+        font-size: 0.7rem;
+        padding: var(--space-1) var(--space-3);
+        margin-bottom: var(--space-4);
+    }
+
+    .hero__title-main {
+        font-size: clamp(2.5rem, 15vw, 4rem);
+        line-height: 1;
+    }
+
+    .hero__title-line {
+        font-size: clamp(0.9rem, 3vw, 1.2rem);
+        letter-spacing: 0.1em;
+    }
+
+    .hero__slogan {
+        font-size: 0.95rem;
+        margin-bottom: var(--space-2);
+    }
+
+    .hero__subtitle {
+        font-size: 0.85rem;
+        margin-bottom: var(--space-6);
+        padding: 0 var(--space-2);
+    }
+
+    .hero__buttons {
+        margin-bottom: var(--space-8);
+    }
+
+    .btn {
+        padding: var(--space-3) var(--space-5);
+        font-size: 0.85rem;
+    }
+
+    /* Stats on mobile */
+    .hero__stats {
+        gap: var(--space-2);
+        flex-wrap: nowrap;
+    }
+
+    .hero__stat {
+        padding: var(--space-2) var(--space-3);
+        min-width: auto;
+        flex: 1;
+    }
+
+    .hero__stat-number {
+        font-size: 1.5rem;
+    }
+
+    .hero__stat-label {
+        font-size: 0.55rem;
+    }
+
+    /* Hide scroll indicator on very small screens */
+    .hero__scroll {
+        bottom: var(--space-4);
+    }
+
+    .scroll-indicator span {
+        display: none;
+    }
+
+    .scroll-arrow {
+        width: 20px;
+        height: 32px;
+    }
+
+    /* Histoire cards */
+    .histoire__card {
+        padding: var(--space-5);
+    }
+
+    .histoire__card--featured {
+        padding: var(--space-5);
+    }
+
+    .histoire__card h3 {
+        font-size: 1.25rem;
+    }
+
+    .histoire__card p {
+        font-size: 0.9rem;
+    }
+
+    .histoire__card-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: var(--space-4);
+    }
+
+    .histoire__card-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .histoire__grid .histoire__card {
+        padding: var(--space-4);
+    }
+
+    .histoire__grid .histoire__card h4 {
+        font-size: 1rem;
+    }
+
+    .histoire__grid .histoire__card p {
+        font-size: 0.85rem;
+    }
+
+    /* Timeline mobile fixes */
+    .timeline {
+        padding-left: var(--space-6);
+    }
+
+    .timeline::before {
+        left: 4px;
+    }
+
+    .timeline__item::before {
+        left: -22px;
+        width: 10px;
+        height: 10px;
+    }
+
+    .timeline__date {
+        font-size: 0.85rem;
+    }
+
+    .timeline__content h4 {
+        font-size: 0.95rem;
+    }
+
+    .timeline__content p {
+        font-size: 0.8rem;
+    }
+
+    /* Section titles */
+    .section__title {
+        font-size: 1.75rem;
+    }
+
+    .section__subtitle {
+        font-size: 0.95rem;
+    }
+
+    /* Tournois cards */
+    .tournoi-card {
+        padding: var(--space-5);
+    }
+
+    .tournoi-card__title {
+        font-size: 1.15rem;
+    }
+
+    .tournoi-card__description {
+        font-size: 0.85rem;
+    }
+
+    .tournoi-card__details {
+        gap: var(--space-3);
+    }
+
+    .tournoi-card__detail {
+        font-size: 0.8rem;
+    }
+
+    .tournoi-card__status {
+        font-size: 0.8rem;
+        padding: var(--space-2) var(--space-4);
+    }
+
+    /* Galerie mobile */
+    .galerie__grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-4);
+    }
+
+    .galerie__item--large,
+    .galerie__item--wide {
+        grid-column: span 1;
+    }
+
+    .galerie__caption {
+        font-size: 0.8rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    /* Contact cards */
+    .contact__card {
+        padding: var(--space-4);
+    }
+
+    .contact__card-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .contact__card-icon svg {
+        width: 24px;
+        height: 24px;
+    }
+
+    .contact__card-content h3 {
+        font-size: 1rem;
+    }
+
+    .contact__card-content p {
+        font-size: 0.85rem;
+    }
+
+    /* Footer mobile */
+    .footer__content {
+        gap: var(--space-6);
+    }
+
+    .footer__brand {
+        text-align: center;
+    }
+
+    .footer__logo {
+        justify-content: center;
+    }
+
+    .footer__links {
+        flex-direction: column;
+        gap: var(--space-6);
+        text-align: center;
+    }
+
+    .footer__social {
+        justify-content: center;
+    }
+
+    /* Map placeholder */
+    .map-placeholder {
+        min-height: 250px;
+    }
+
+    .map-placeholder__content h3 {
+        font-size: 1.1rem;
+    }
+
+    .map-placeholder__content p {
+        font-size: 0.85rem;
+    }
+}
+
+/* Extra small screens (max-width: 360px) */
+@media (max-width: 360px) {
+    .hero__title-main {
+        font-size: 2.2rem;
+    }
+
+    .hero__stat-number {
+        font-size: 1.2rem;
+    }
+
+    .hero__stat-label {
+        font-size: 0.5rem;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero__buttons {
+        flex-direction: column;
+        width: 100%;
     }
 }
